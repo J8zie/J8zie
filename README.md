@@ -54,7 +54,7 @@ Welcome to my GitHub profile! I'm a BSIT student who loves building software pro
     <img width="49%" src="https://github-stats-extended.vercel.app/api?username=J8zie&amp;card_width=500&amp;show_icons=true&amp;hide_rank=true&amp;include_all_commits=true&amp;theme=default&amp;bg_color=FFFEFE&amp;title_color=FB8C00&amp;text_color=151515&amp;icon_color=FB8C00&amp;hide_border=true&amp;border_radius=5" alt="GitHub stats" />
   </a>
   <a href="https://github.com/J8zie">
-    <img width="49%" src="https://github-stats-extended.vercel.app/api?username=J8zie&amp;layout=compact&amp;langs_count=5&amp;card_width=500&amp;theme=default&amp;bg_color=FFFEFE&amp;title_color=FB8C00&amp;text_color=151515&amp;hide_border=true&amp;border_radius=5" alt="Top languages" />
+    <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs?username=J8zie&amp;layout=compact&amp;langs_count=5&amp;card_width=500&amp;theme=default&amp;bg_color=FFFEFE&amp;title_color=FB8C00&amp;text_color=151515&amp;hide_border=true&amp;border_radius=5" alt="Top languages" />
   </a>
   <br />
   <a href="https://github.com/J8zie">
